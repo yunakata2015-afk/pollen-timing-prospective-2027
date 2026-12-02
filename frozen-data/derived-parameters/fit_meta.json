@@ -1,0 +1,105 @@
+{
+ "source_code": "github-repo/code/poolrun.py fit() (verbatim via import)",
+ "train_rows_full": 1561,
+ "train_rows_after_exclusion": 1515,
+ "exclusion_rule": "coverage >= 0.80 or coverage is NaN (poolrun.py EXCLUSION FIT)",
+ "n_sites_with_centers": 166,
+ "n_pools": {
+  "block|中四国": 4,
+  "block|中部": 4,
+  "block|九州": 4,
+  "block|関東": 4,
+  "block|関西": 4,
+  "pacific|all": 4,
+  "pref|三重県": 4,
+  "pref|京都府": 4,
+  "pref|佐賀県": 4,
+  "pref|兵庫県": 4,
+  "pref|千葉県": 4,
+  "pref|和歌山県": 4,
+  "pref|埼玉県": 4,
+  "pref|大分県": 4,
+  "pref|大阪府": 4,
+  "pref|奈良県": 4,
+  "pref|宮崎県": 4,
+  "pref|富山県": 4,
+  "pref|山口県": 4,
+  "pref|山梨県": 4,
+  "pref|岐阜県": 4,
+  "pref|岡山県": 4,
+  "pref|島根県": 4,
+  "pref|広島県": 4,
+  "pref|徳島県": 4,
+  "pref|愛媛県": 4,
+  "pref|愛知県": 4,
+  "pref|新潟県": 4,
+  "pref|東京都": 4,
+  "pref|栃木県": 4,
+  "pref|滋賀県": 4,
+  "pref|熊本県": 4,
+  "pref|石川県": 4,
+  "pref|神奈川県": 4,
+  "pref|福井県": 4,
+  "pref|福岡県": 4,
+  "pref|群馬県": 4,
+  "pref|茨城県": 4,
+  "pref|長崎県": 4,
+  "pref|長野県": 4,
+  "pref|静岡県": 4,
+  "pref|香川県": 4,
+  "pref|高知県": 4,
+  "pref|鳥取県": 4,
+  "pref|鹿児島県": 4
+ },
+ "calibration_file": "/home/hatch/workspace/goals/shiga-pollen-timing-probability-model/hidden_files/pool-run-2026-11-11/calibration_maps.json",
+ "calibration_md5": "eb0176811b18a970109fc37be6fcefd3",
+ "calibration_md5_expected": "eb0176811b18a970109fc37be6fcefd3",
+ "calibration_md5_match": true,
+ "calibration_maps": {
+  "clim|onset7d": {
+   "a": 0.018479734598198877,
+   "b": 0.1973161196525588
+  },
+  "clim|onset3d": {
+   "a": -0.6217929018820432,
+   "b": 0.3134524840871019
+  },
+  "clim|full7d": {
+   "a": 0.371613278014474,
+   "b": 0.7207572252632458
+  },
+  "clim|full3d": {
+   "a": 0.10822044399154694,
+   "b": 0.7242930509063268
+  },
+  "rule|onset7d": {
+   "a": 0.3214685426489591,
+   "b": 0.32706672509605345
+  },
+  "rule|onset3d": {
+   "a": -0.5653183679244679,
+   "b": 0.298588715077375
+  },
+  "rule|full7d": {
+   "a": 0.5778878076369377,
+   "b": 0.8147656082915412
+  },
+  "rule|full3d": {
+   "a": 0.43968006725869463,
+   "b": 0.836635033177713
+  }
+ },
+ "pairing_success_roster": "21/23",
+ "unpaired_roster": [
+  {
+   "都道府県": "和歌山県",
+   "地点": "橋本市",
+   "中心の出所": "pref（県中心フォールバック）"
+  },
+  {
+   "都道府県": "山口県",
+   "地点": "山口市",
+   "中心の出所": "pref（県中心フォールバック）"
+  }
+ ]
+}
