@@ -1,0 +1,13 @@
+{
+ "run_date": "2026-12-28",
+ "mode": "trial",
+ "started_jst": "2026-12-28T13:00:29.465266+09:00",
+ "finished_jst": "2026-12-28T13:00:53.578689+09:00",
+ "ok_sites": 23,
+ "failures": [],
+ "crossings": [],
+ "forecast_rows": 161,
+ "max_B_rule_onset7d_cal": 0.1960938439111711,
+ "max_B_rule_full7d_cal": 0.006371690074049246,
+ "csv_sha256": "06f6631c099c30d4ac7740aee17235b9d26a05940dbe72a834903acfab0855aa"
+}
