@@ -1,0 +1,14 @@
+{
+ "run_date": "2026-12-31",
+ "mode": "trial",
+ "started_jst": "2026-12-31T12:57:23.249822+09:00",
+ "finished_jst": "2026-12-31T12:57:41.001361+09:00",
+ "ok_sites": 23,
+ "failures": [],
+ "crossings": [],
+ "forecast_rows": 161,
+ "max_B_rule_onset7d_cal": 0.1759474527898626,
+ "max_B_rule_full7d_cal": 0.006371690074049246,
+ "csv_sha256": "3272fa4d5c99fcb8dac971d8dfe559e6b5ecb4dedc133aab86db2601b6736612",
+ "forecast_csv_sha256": "8090b86ce15b585a548be56e29d2d555a5044bf82c25c6b9b7f120800414aa38"
+}
