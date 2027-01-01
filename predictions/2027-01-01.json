@@ -1,0 +1,14 @@
+{
+ "run_date": "2027-01-01",
+ "mode": "production",
+ "started_jst": "2027-01-01T12:57:16.055215+09:00",
+ "finished_jst": "2027-01-01T12:57:31.929066+09:00",
+ "ok_sites": 23,
+ "failures": [],
+ "crossings": [],
+ "forecast_rows": 161,
+ "max_B_rule_onset7d_cal": 0.1759474527898626,
+ "max_B_rule_full7d_cal": 0.006371690074049246,
+ "csv_sha256": "5fe484b30e2ee205971a85982bc39c86a071d0557a0d0e3c771c0de5a4bdceb5",
+ "forecast_csv_sha256": "61c132ddac173de802909efafe499d8d393a9d2b3c262f6911b0a2797a1ac6ca"
+}
